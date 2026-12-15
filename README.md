@@ -1,0 +1,2 @@
+# MKYKING
+DAY 1
